@@ -1,0 +1,134 @@
+/* univarsel sector  */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.poppins-thin {
+  font-family: "Poppins", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+/* header section  */
+
+.header-contenar {
+  width: 100%;
+  height: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: ;
+}
+
+.head-titel {
+  padding-left: 120px;
+  padding-top: 87px;
+}
+
+.header-nav {
+  display: flex;
+  gap: 34px;
+  padding-right: 120px;
+  padding-top: 87px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.head-titel h1 {
+  font-size: 24px;
+  font-weight: 700;
+  font-style: bold;
+}
+.header-nav a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.header-nav li {
+  list-style-type: none;
+}
+
+/* hero-section  */
+
+.hero-section {
+}
+.hero-contenar {
+  display: flex;
+  width: 100%;
+  height: 10rem;
+  margin-top: 300px;
+  align-items: center;
+  justify-content:space-around;
+}
+
+
+.hero-head{
+
+    max-width:582px;
+    max-height: 270px;
+    
+}
+
+.hero-h{font-size:52px; font-weight: 700; font-style: bold; color: #3A3A3A; margin-bottom: 16px;}
+
+.hero-p{ font-size: 16px; font-weight: 600; color: #3A3A3A;}
+
+
+
+
+.hero-image {
+  width: 440px;
+  height: 414px;
+ 
+}
+
+.hero-image > img {
+  width: 100%;
+   position: relative;
+  z-index: 10;
+}
+.image-2 {
+  position: absolute;
+ 
+}
+
+.image-2 > img {
+  width: 100%;
+}
+
+.hero-btn{width: 196px; height: 44px; padding: 10px 24px; margin-top: 26px; font-size: 16px; font-weight: 700; border-radius:41px; background-color: #E02C6D; color: #ffff; display: flex; align-items: center; justify-content: center; gap: 10px;}
+
+
+
+/* our patner section  */
+
+.our-patnar-con{ display: flex; max-width: 1110px; max-height: 110px; align-items: center; justify-content: center; margin: 350px ; gap: 90px;}
+
+.our-image{ width: 55px; height: 31px;}
+
+
+
+/* popular section  */
+
+.popular-section{max-width:100%; height: 3306px; margin: 0 auto;}
+
+.popular-section > h1{ text-align: center; margin-bottom: 200px;}
+
+.popular-sec-con{ 
+    /* border: 1px solid red; */
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    /* grid-template-rows: repeat(3,1fr); */
+    max-width: 1200px;
+   margin: 0 auto;
+   gap: 20px;
+
+}
+
+.popular-box{ width: 330px; height: 400px; padding: 17px; border: 1px solid rgb(255, 247, 247); margin-top: 47px;align-items: center; justify-content: center; box-shadow:0px 0px 40px 0px; border-radius: 8px;} 
+
+.popular-box > img { width: 100%; border-radius: 8px;}
+
